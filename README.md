@@ -1,17 +1,22 @@
 Telecom Customer Churn Analysis
+
+
 Project Overview
 This project analyzes customer churn in the telecom industry using Power BI.
 The goal is to identify key drivers of churn and provide actionable insights
 to improve customer retention.
+
 
 Tools Used
 Power BI
 Excel / CSV
 GitHub
 
+
 Dataset
 The dataset contains customer demographic information, service usage,
 contract details, and churn status.
+
 
 Key Insights
 Higher churn observed among month-to-month contracts
